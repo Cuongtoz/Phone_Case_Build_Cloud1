@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69a90f9efc505ee4186d076f6423a188, type: 3}
+  m_Name: ToolShopConfig
+  m_EditorClassIdentifier: 
+  categories:
+  - category: 0
+    skins:
+    - id: 0
+      icon: {fileID: 21300000, guid: 13b864f785048d54880a50f851d81ba1, type: 3}
+      isDefault: 0
+    - id: 1
+      icon: {fileID: 21300000, guid: 7a7b843483a952a4b97e857a18a38099, type: 3}
+      isDefault: 0
+    - id: 2
+      icon: {fileID: 21300000, guid: 4ee40e7fdd817e141b64ef204cd1d2ba, type: 3}
+      isDefault: 0
+    - id: 3
+      icon: {fileID: 21300000, guid: 1955dbb217831cf468299529de7fccb4, type: 3}
+      isDefault: 0
+    - id: 4
+      icon: {fileID: 21300000, guid: 1955dbb217831cf468299529de7fccb4, type: 3}
+      isDefault: 0
+    - id: 5
+      icon: {fileID: 21300000, guid: 766a10a453b406c44ba7f999bd59b752, type: 3}
+      isDefault: 0
+    - id: 6
+      icon: {fileID: 0}
+      isDefault: 0
+    - id: 7
+      icon: {fileID: 0}
+      isDefault: 0
+    - id: 8
+      icon: {fileID: 0}
+      isDefault: 0
+  - category: 1
+    skins:
+    - id: 0
+      icon: {fileID: 21300000, guid: 4721e426d49dbef4b8aeccfafe506094, type: 3}
+      isDefault: 0
+    - id: 1
+      icon: {fileID: 21300000, guid: 1dea04c43fb5a684bbea74c7d2c894bf, type: 3}
+      isDefault: 0
+    - id: 2
+      icon: {fileID: 21300000, guid: 0a1d2cda2a1c9c54d956aa5df71b2018, type: 3}
+      isDefault: 0
+    - id: 3
+      icon: {fileID: 21300000, guid: 5d5cbf687a1f8aa43af95947baad8241, type: 3}
+      isDefault: 0
+    - id: 4
+      icon: {fileID: 21300000, guid: 3c898d74c6c5bcf45a6fc578a6b5a607, type: 3}
+      isDefault: 0
+    - id: 5
+      icon: {fileID: 21300000, guid: 2f1be0d150628b5489183824230bd2a1, type: 3}
+      isDefault: 0
+    - id: 6
+      icon: {fileID: 21300000, guid: 25d5852cdb215c74b90c4ab18d86fa3b, type: 3}
+      isDefault: 0
+  - category: 2
+    skins:
+    - id: 0
+      icon: {fileID: 21300000, guid: 13e503e15fc447c4faf3791598bbd785, type: 3}
+      isDefault: 0
+    - id: 1
+      icon: {fileID: 21300000, guid: b111ee9716b1ad94e843da489ad67b22, type: 3}
+      isDefault: 0
+    - id: 2
+      icon: {fileID: 21300000, guid: 379dc58d5ebbe974790926536f8a4b15, type: 3}
+      isDefault: 0
+    - id: 3
+      icon: {fileID: 21300000, guid: 4249f23d543a4c743955ff2e0e2bf302, type: 3}
+      isDefault: 0
+    - id: 4
+      icon: {fileID: 21300000, guid: 84649349fd96bdc4e83bd99a396c49da, type: 3}
+      isDefault: 0
+    - id: 5
+      icon: {fileID: 21300000, guid: a00cfe62918535a409dc2c9694899d3c, type: 3}
+      isDefault: 0
+    - id: 6
+      icon: {fileID: 21300000, guid: da53fcf71be1a3a43a6e529ce0cb43e3, type: 3}
+      isDefault: 0
+    - id: 7
+      icon: {fileID: 21300000, guid: c1405f54aecd6464f8475f14848ffd64, type: 3}
+      isDefault: 0
+    - id: 8
+      icon: {fileID: 21300000, guid: 57744067b57310b4c8af3a7728ad1fd9, type: 3}
+      isDefault: 0

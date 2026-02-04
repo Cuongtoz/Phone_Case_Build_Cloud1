@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50ca8d5f99e03ea4dad2c8c5ddea8e59, type: 3}
+  m_Name: PlayIndex 1
+  m_EditorClassIdentifier: 
+  entries:
+  - fromPlayIndex: 1
+    toPlayIndex: 1
+    startType: 0
+    mode: {fileID: 11400000, guid: ef35115a03bcb5b46887b0e232502daf, type: 2}
+    ignoreUnlock: 1
+  - fromPlayIndex: 2
+    toPlayIndex: 2
+    startType: 1
+    mode: {fileID: 0}
+    ignoreUnlock: 0
+  - fromPlayIndex: 3
+    toPlayIndex: 3
+    startType: 0
+    mode: {fileID: 11400000, guid: bbf33eece8bf9474791c06c1adb32a13, type: 2}
+    ignoreUnlock: 1
+  - fromPlayIndex: 4
+    toPlayIndex: 4
+    startType: 0
+    mode: {fileID: 11400000, guid: 6f7c105e1ee48644fbe83ccb4812f9e6, type: 2}
+    ignoreUnlock: 1
+  - fromPlayIndex: 5
+    toPlayIndex: 200
+    startType: 1
+    mode: {fileID: 0}
+    ignoreUnlock: 0
+  defaultStartType: 0
+  defaultMode: {fileID: 11400000, guid: a95f98a3ad4d13a48ac8adb11b74b7df, type: 2}
+  defaultIgnoreUnlock: 0

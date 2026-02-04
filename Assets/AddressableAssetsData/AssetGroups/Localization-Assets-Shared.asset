@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-Shared
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-Shared
+  m_Data:
+    m_SerializedData: []
+  m_GUID: be419891ef84f254f8b1746e1506825d
+  m_SerializeEntries:
+  - m_GUID: 4c94e0bef346c4fafa5b72ba658cdab4
+    m_Address: Assets/Packages/Ultimate Screenshot Tool/Scripts/ScreenshotSubComponents/Demo/UnityLocalizationTables/TRS
+      Demo UI Text Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 4c6952f8325fb634896873bb43a6f5c4, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 2cb560126ba5ada4ebcf3fe6233b9045, type: 2}
+    - {fileID: 11400000, guid: b8dd18068aba51e41a35031dc5998a7f, type: 2}

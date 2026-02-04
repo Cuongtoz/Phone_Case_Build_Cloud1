@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 978b68aca2dfe9b40bb288c7b74d2b3b, type: 3}
+  m_Name: Charm 6
+  m_EditorClassIdentifier: 
+  id: 5
+  isUnlock: 1
+  icon: {fileID: 21300000, guid: 1dbff795eb9dbc840b3e3208bef14ff9, type: 3}
+  prefab: {fileID: 33416955980247920, guid: 58c5b8ea1ff297946a154ed1753dbd07, type: 3}
